@@ -1,0 +1,46 @@
+Project Title:
+Student Performance Prediction using Machine Learning
+
+Objective:
+To predict a student's final performance (G3) using study-related and academic factors.
+
+Dataset:
+Student Performance Dataset
+
+Features Used:
+1. studytime
+2. failures
+3. absences
+4. G1
+5. G2
+
+Target Variable:
+G3 (Final Grade)
+
+Algorithms Tested:
+1. Linear Regression
+2. Decision Tree Regressor
+3. Random Forest Regressor
+
+Results:
+
+Linear Regression MAE:
+1.339
+
+Decision Tree MAE:
+1.0443
+
+Random Forest MAE:
+1.0525
+
+Best Model:
+Decision Tree Regressor
+
+Reason:
+It produced the lowest Mean Absolute Error.
+
+Important Observation:
+Previous grades (G1 and G2) had the strongest influence on predicting final grades.
+
+Conclusion:
+Student performance can be predicted effectively using machine learning. Previous academic performance plays a major role in forecasting final grades.
